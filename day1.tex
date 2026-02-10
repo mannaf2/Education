@@ -1,0 +1,105 @@
+% /home/hacked/Documents/Github/mannaf2/Education/day1.tex
+\documentclass[11pt,a4paper]{article}
+
+% ---- Encoding & fonts ----
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% ---- Page layout ----
+\usepackage[margin=1in]{geometry}
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+
+% ---- Math & Theorems ----
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ---- Graphics, tables, lists ----
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+
+% ---- Code listings ----
+\usepackage{listings}
+\usepackage{xcolor}
+\lstset{
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    commentstyle=\color{gray}\itshape,
+    stringstyle=\color{red!60!black},
+    breaklines=true,
+    frame=single,
+    numbers=left,
+    numberstyle=\tiny,
+    tabsize=2,
+    language=Python
+}
+
+% ---- Hyperlinks ----
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+
+% ---- Metadata ----
+\title{Day 1 — Course Notes}
+\author{Instructor Name \\ \small course@institution.edu}
+\date{\today}
+
+% ---- Document ----
+\begin{document}
+\maketitle
+\begin{abstract}
+Short summary of today's topics and goals.
+\end{abstract}
+
+\tableofcontents
+\bigskip
+
+\section{Introduction}
+Brief introduction and learning objectives.
+
+\section{Main Concepts}
+\subsection{Definitions}
+\begin{definition}
+A concise definition goes here.
+\end{definition}
+
+\subsection{Key Theorem}
+\begin{theorem}
+Statement of a key theorem.
+\end{theorem}
+\begin{proof}
+A short proof or sketch.
+\end{proof}
+
+\section{Examples}
+% \begin{example}
+% An illustrative example.
+% \end{example}
+
+\section{Exercises}
+\begin{enumerate}[label=\arabic*.]
+    \item Exercise 1: ...
+    \item Exercise 2: ...
+\end{enumerate}
+
+\section{Solutions (optional)}
+\textbf{Solution 1.} A short solution description.
+
+\section{Code Example}
+\begin{lstlisting}
+# Simple Python example
+def hello(name):
+        return f"Hello, {name}!"
+
+print(hello("World"))
+\end{lstlisting}
+
+\section{References and Further Reading}
+List references or pointers to textbooks and papers.
+
+\end{document}
